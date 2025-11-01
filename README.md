@@ -18,26 +18,7 @@ It also integrates **SHAP-based explainability** within a Flask web interface to
 
 ## 🏗️ **Project Structure**
 
-```
-📦 Software_Defect_Prediction/
-│
-├── app.py                         # Flask main application
-├── saved_models/
-│   ├── bilstm_mlp_leo_model.keras # Trained BiLSTM+MLP model
-│   ├── scaler.pkl                 # Scaler used during training
-│   └── feature_info.pkl           # Contains feature names
-│
-├── Datasets/
-│   └── nasa_dataset/
-│       └── Test_data.csv          # Test dataset for predictions
-│
-├── static/
-│   └── explain/                   # Folder for saving SHAP plots
-│
-├── templates/                     # (optional if using render_template)
-│
-└── README.md                      # Project documentation
-```
+
 
 ---
 
@@ -46,8 +27,8 @@ It also integrates **SHAP-based explainability** within a Flask web interface to
 ### 1️⃣ Clone the Repository
 
 ```bash
-git clone https://github.com/<your-username>/NASA-Software-Defect-Prediction.git
-cd NASA-Software-Defect-Prediction
+git clone https://github.com/radhikakj/Software-Defects-.git
+cd Software-Defects
 ```
 
 ### 2️⃣ Create a Virtual Environment
@@ -139,23 +120,15 @@ static/explain/shap_row_1.png
 
 ---
 
-## 📷 **Screenshots (Optional)**
 
-You can add screenshots like:
 
-```markdown
-![Home Page](static/screenshots/homepage.png)
-![Prediction Result](static/screenshots/prediction.png)
-![SHAP Explainability](static/screenshots/shap_plot.png)
-```
 
----
 
 ## 👩‍💻 **Author**
 
 **Radhika K J**  
 Machine Learning Engineer | Research Programmer  
-🌐 [Portfolio](https://radhikakj.netlify.app)  
+  
 🔗 [LinkedIn](https://www.linkedin.com/in/radhika-k-j-/)  
 💻 [GitHub](https://github.com/radhikakj)  
 📊 [Kaggle](https://www.kaggle.com/radhikakj)
@@ -170,7 +143,6 @@ Machine Learning Engineer | Research Programmer
 - Add **dataset upload option** for new testing samples  
 
 ---
-
-## 📝 **License**
+ 
 
 This project is open source and available under the [MIT License](LICENSE).
