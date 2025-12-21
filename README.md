@@ -119,6 +119,8 @@ static/explain/shap_row_1.png
 - Lines_of_Code
 
 ---
+<img width="1807" height="860" alt="image" src="https://github.com/user-attachments/assets/fe84916a-fb2b-4f35-b09c-75c6908849d4" />
+
 
 
 
